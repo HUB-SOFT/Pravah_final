@@ -1,7 +1,0 @@
-{
-  "$schema": "https://openapi.vercel.sh/vercel.json",
-  "_comment": "Frontend-only deployment (Route B). Rename this file to vercel.json when the API runs on Render/Railway and only the interface is hosted on Vercel.",
-  "buildCommand": "",
-  "outputDirectory": "web",
-  "cleanUrls": true
-}

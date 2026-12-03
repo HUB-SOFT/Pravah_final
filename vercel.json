@@ -1,19 +1,7 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "builds": [
-    {
-      "src": "api/index.py",
-      "use": "@vercel/python",
-      "config": { "maxLambdaSize": "25mb", "includeFiles": ["app/**"] }
-    },
-    { "src": "web/**", "use": "@vercel/static" }
-  ],
-  "routes": [
-    { "src": "/api/(.*)", "dest": "api/index.py" },
-    { "src": "/uploads/(.*)", "dest": "api/index.py" },
-    { "src": "/(.*)", "dest": "/web/$1" }
-  ],
-  "functions": {
-    "api/index.py": { "maxDuration": 30 }
-  }
+  "_comment": "Frontend-only deployment (Route B). Rename this file to vercel.json when the API runs on Render/Railway and only the interface is hosted on Vercel.",
+  "buildCommand": "",
+  "outputDirectory": "web",
+  "cleanUrls": true
 }
