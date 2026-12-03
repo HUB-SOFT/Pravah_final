@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Environment
+.env
+
+# Database
+data/*.db
+data/*.db-journal
+data/*.sqlite3
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Uploaded media
+data/uploads/*
+!data/uploads/.gitkeep
+
+# Test artefacts
+tests/shots/
